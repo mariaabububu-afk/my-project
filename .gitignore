@@ -1,0 +1,10 @@
+node_modules/
+venv/
+_pycache_/
+*.ryc
+.idea/
+.vscode/
+.env
+*.log
+dist/
+build/
